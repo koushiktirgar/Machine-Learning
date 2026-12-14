@@ -1,5 +1,5 @@
 
-##Medical Insurance Cost Prediction
+**Medical Insurance Cost Prediction**
 
 1. Problem Statement
 
