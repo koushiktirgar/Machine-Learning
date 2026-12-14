@@ -9,4 +9,6 @@ This directory contains end-to-end classification projects focused on predicting
 ```text
 Classification/
 ├── Sleep Debt Prediction/
+├── Loan Approval Predection/
+├── Heart Disease Prediction/
 └── README.md
